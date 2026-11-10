@@ -207,7 +207,7 @@ def generate_report(report_name, *data_rows, **report_settings):
     else:
         for i, row in enumerate(data_rows, 1):
             print(f"  {i}. {row}")
-    
+
     print("--- КОНЕЦ ОТЧЕТА ---\n")
 
 # Примеры использования
